@@ -1,0 +1,141 @@
+{
+  "date": "2026-12-11",
+  "generated": "2026-12-11T23:01:03+01:00",
+  "stations": [
+    {
+      "code": "bp",
+      "name": "Budapest",
+      "water": "Duna",
+      "level": 50,
+      "change": 11,
+      "date": "2026-12-11",
+      "historical": {
+        "min": 50,
+        "max": 584,
+        "median": 175,
+        "mean": 206,
+        "count": 77
+      }
+    },
+    {
+      "code": "nm",
+      "name": "Nagymaros",
+      "water": "Duna",
+      "level": -52,
+      "change": 7,
+      "date": "2026-12-11",
+      "historical": {
+        "min": -52,
+        "max": 440,
+        "median": 83,
+        "mean": 107,
+        "count": 77
+      }
+    },
+    {
+      "code": "mo",
+      "name": "Mohács",
+      "water": "Duna",
+      "level": 37,
+      "change": -9,
+      "date": "2026-12-11",
+      "historical": {
+        "min": 37,
+        "max": 648,
+        "median": 254,
+        "mean": 292,
+        "count": 77
+      }
+    },
+    {
+      "code": "vn",
+      "name": "Vásárosnamény",
+      "water": "Tisza",
+      "level": -138,
+      "change": -3,
+      "date": "2026-12-11",
+      "historical": {
+        "min": -193,
+        "max": 856,
+        "median": -74,
+        "mean": -27,
+        "count": 77
+      }
+    },
+    {
+      "code": "so",
+      "name": "Szolnok",
+      "water": "Tisza",
+      "level": -194,
+      "change": -4,
+      "date": "2026-12-11",
+      "historical": {
+        "min": -207,
+        "max": 660,
+        "median": -29,
+        "mean": 50,
+        "count": 27
+      }
+    },
+    {
+      "code": "se",
+      "name": "Szeged",
+      "water": "Tisza",
+      "level": 100,
+      "change": 2,
+      "date": "2026-12-11",
+      "historical": {
+        "min": -132,
+        "max": 559,
+        "median": 140,
+        "mean": 162,
+        "count": 77
+      }
+    },
+    {
+      "code": "si",
+      "name": "Siófok",
+      "water": "Balaton",
+      "level": 42,
+      "change": -4,
+      "date": "2026-12-11",
+      "historical": {
+        "min": 31,
+        "max": 130,
+        "median": 83,
+        "mean": 84,
+        "count": 58
+      }
+    },
+    {
+      "code": "ba",
+      "name": "Balaton átlag",
+      "water": "Balaton",
+      "level": 40,
+      "change": 0,
+      "date": "2026-12-11",
+      "historical": {
+        "min": 30,
+        "max": 126,
+        "median": 89,
+        "mean": 87,
+        "count": 61
+      }
+    },
+    {
+      "code": "ag",
+      "name": "Agárd",
+      "water": "Velencei-tó",
+      "level": 20,
+      "change": 1,
+      "date": "2026-12-11",
+      "historical": {
+        "min": 20,
+        "max": 187,
+        "median": 133,
+        "mean": 128,
+        "count": 77
+      }
+    }
+  ]
+}
